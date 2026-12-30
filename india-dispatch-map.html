@@ -48,6 +48,7 @@
     <line class="route-line" x1="121.91" y1="391.19" x2="431.45" y2="316.4"></line>
     <line class="route-line" x1="121.91" y1="391.19" x2="189.66" y2="580.23"></line>
     <line class="route-line" x1="121.91" y1="391.19" x2="380.69" y2="365.29"></line>
+    <line class="route-line" x1="121.91" y1="391.19" x2="268.0" y2="516.1"></line>
   </g>
   <g id="pulse-layer"></g>
   <g id="city-layer">
@@ -109,6 +110,10 @@
       <circle class="city-dot" cx="380.69" cy="365.29" r="3.5"></circle>
       <text class="city-label" x="387.69" y="359.29">Bhubaneswar</text>
     </g>
+    <g class="city" data-name="Chennai">
+      <circle class="city-dot" cx="268.0" cy="516.1" r="3.5"></circle>
+      <text class="city-label" x="275.0" y="510.1">Chennai</text>
+    </g>
   </g>
 </svg>
 <script>
@@ -119,7 +124,7 @@
   // this avoids the map appearing blank on a slow/first-time page load).
   var svg = document.getElementById('stage');
   var originXY = { x: 121.91, y: 391.19 };
-  var CITIES = [{"name": "Pune", "x": 141.47, "y": 402.93}, {"name": "Ahmedabad", "x": 115.78, "y": 306.65}, {"name": "Vapi", "x": 122.45, "y": 363.69}, {"name": "Indore", "x": 181.47, "y": 313.22}, {"name": "Rajkot", "x": 80.42, "y": 322.21}, {"name": "Silvassa", "x": 124.27, "y": 365.77}, {"name": "Delhi NCR", "x": 206.35, "y": 180.37}, {"name": "Gurugram", "x": 204.83, "y": 185.93}, {"name": "Ludhiana", "x": 181.46, "y": 129.76}, {"name": "Bengaluru", "x": 216.19, "y": 518.21}, {"name": "Coimbatore", "x": 203.42, "y": 558.16}, {"name": "Kolkata", "x": 431.45, "y": 316.4}, {"name": "Kochi", "x": 189.66, "y": 580.23}, {"name": "Bhubaneswar", "x": 380.69, "y": 365.29}];
+  var CITIES = [{"name": "Pune", "x": 141.47, "y": 402.93}, {"name": "Ahmedabad", "x": 115.78, "y": 306.65}, {"name": "Vapi", "x": 122.45, "y": 363.69}, {"name": "Indore", "x": 181.47, "y": 313.22}, {"name": "Rajkot", "x": 80.42, "y": 322.21}, {"name": "Silvassa", "x": 124.27, "y": 365.77}, {"name": "Delhi NCR", "x": 206.35, "y": 180.37}, {"name": "Gurugram", "x": 204.83, "y": 185.93}, {"name": "Ludhiana", "x": 181.46, "y": 129.76}, {"name": "Bengaluru", "x": 216.19, "y": 518.21}, {"name": "Coimbatore", "x": 203.42, "y": 558.16}, {"name": "Kolkata", "x": 431.45, "y": 316.4}, {"name": "Kochi", "x": 189.66, "y": 580.23}, {"name": "Bhubaneswar", "x": 380.69, "y": 365.29}, {"name": "Chennai", "x": 268.0, "y": 516.1}];
   var started = false;
 
   var cityLayer = document.getElementById('city-layer');
